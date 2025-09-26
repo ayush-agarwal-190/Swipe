@@ -1,0 +1,141 @@
+/* src/App.css */
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-header {
+  background: #001529;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header h1 {
+  color: white;
+  margin: 0;
+}
+
+.app-content {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Resume Upload Styles */
+.resume-upload-card {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.resume-steps {
+  margin-bottom: 24px;
+}
+
+.upload-section {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.upload-hint {
+  color: #666;
+  margin-top: 8px;
+}
+
+.missing-info-form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.ready-section {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.success-icon {
+  font-size: 48px;
+  color: #52c41a;
+  margin-bottom: 16px;
+}
+
+/* Chat Interface Styles */
+.chat-interface {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.chat-messages {
+  height: 400px;
+  overflow-y: auto;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.user-message .ant-list-item-meta {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.user-message .ant-avatar {
+  margin-left: 12px;
+}
+
+.ai-message .ant-avatar {
+  margin-right: 12px;
+}
+
+.chat-input {
+  display: flex;
+  gap: 8px;
+}
+
+.send-button {
+  align-self: flex-end;
+  height: auto;
+}
+
+/* Timer Styles */
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.time-text {
+  min-width: 40px;
+}
+
+/* Dashboard Styles */
+.dashboard-controls {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .app-content {
+    padding: 16px;
+  }
+  
+  .chat-input {
+    flex-direction: column;
+  }
+  
+  .send-button {
+    align-self: stretch;
+  }
+  
+  .dashboard-controls {
+    flex-direction: column;
+  }
+  
+  .dashboard-controls .ant-input-search,
+  .dashboard-controls .ant-select {
+    width: 100% !important;
+  }
+}
